@@ -1,7 +1,7 @@
 [submodule "frontend"]
 	path = frontend
 	url = git@github.com:ercs-eoc/ercs-client.git
-	branch = v0.1.0
+	branch = v0.1.1
 
 [submodule "cms"]
 	path = cms
@@ -11,4 +11,4 @@
 [submodule "backend"]
 	path = backend
 	url = git@github.com:ercs-eoc/ercs-backend.git
-	branch = v0.1.0
+	branch = v0.1.1
